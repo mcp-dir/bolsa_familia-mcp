@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/bolsa_familia-mcp",
+  "title": "Bolsa Família",
+  "description": "Checks receipt of the Bolsa Família benefit by a beneficiary from the NIS and reference month/year. ",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/bolsa_familia-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_bolsa_familia"
+    }
+  ]
+}
